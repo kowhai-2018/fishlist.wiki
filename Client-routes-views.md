@@ -1,5 +1,5 @@
 ## / {FishList}
 
-## /fish/:fishname {FishDetails}
+## /fish/:id {FishDetails}
 
 ## /new {?}
