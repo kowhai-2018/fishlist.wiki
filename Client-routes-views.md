@@ -2,4 +2,4 @@
 
 ## /fish/:id {FishDetails}
 
-## /new {?}
+## /new {AddNew}
