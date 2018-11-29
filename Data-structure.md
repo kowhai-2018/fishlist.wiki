@@ -25,5 +25,5 @@ id | level
 
 id | method
 ---|-------
-1 | deep trawler
-2 | driftnet
+1 | 'deep trawler'
+2 | 'driftnet'
