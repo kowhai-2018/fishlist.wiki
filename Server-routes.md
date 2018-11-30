@@ -24,7 +24,7 @@ Returns the list of fish for populating the main page.
 ```
 
 ## GET /fish/:id
-
+Returns the list of fish detail for any given fishID for fish details page.
 
 ```json
 {
