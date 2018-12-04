@@ -15,11 +15,11 @@ id | fish_id | description | image | link | video
 
 ## levels
 
-id | level
----|------
-1 | 'Great'
-2 | 'Good'
-3 | 'Whatever'
+id | level | color
+---|-------|-------
+1 | 'Great' | 'green'
+2 | 'Good' | 'yellow'
+3 | 'Whatever' | 'any color'
 
 ## methods
 
@@ -27,3 +27,8 @@ id | method
 ---|-------
 1 | 'deep trawler'
 2 | 'driftnet'
+
+## users
+
+id | usernname | email | hash 
+---|-----------|-------|------
