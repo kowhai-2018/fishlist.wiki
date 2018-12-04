@@ -35,3 +35,6 @@ Returns the list of fish detail for any given fishID for fish details page.
    "video":"https://www.youtube.com/watch?v=f01uAAAFUVY",
 }
 ```
+
+## POST /fish
+Receives fish and fish detail data and saves it to each tables.
